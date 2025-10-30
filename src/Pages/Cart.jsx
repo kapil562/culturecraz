@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import Header from "./Header";
 import Footer from "./Footer";
 import axios from "axios";
-import { baseurl } from "../../../../Admin/src/Pages/baseurl";
+// import { baseurl } from "../../../../Admin/src/Pages/baseurl";
 
 function Cart() {
   useEffect(() => {

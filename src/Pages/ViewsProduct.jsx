@@ -6,7 +6,7 @@ import Header from "./Header";
 import Footer from "./Footer";
 import { json } from "react-router-dom";
 import axios from "axios";
-import { baseurl } from "../../../../Admin/src/Pages/baseurl";
+// import { baseurl } from "../../../../Admin/src/Pages/baseurl";
 
 function ViewsProduct() {
   const settings = {

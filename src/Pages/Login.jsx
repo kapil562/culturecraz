@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import axios from "axios";
 
 import { useNavigate } from "react-router-dom";
-import { baseurl } from "../../../../Admin/src/Pages/baseurl";
+// import { baseurl } from "../../../../Admin/src/Pages/baseurl";
 
 function Login() {
   const navigate = useNavigate();
