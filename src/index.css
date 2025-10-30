@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+.video{
+    
+    top:0; left: 0;
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+/* .bgg{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721896470295/2a6448f3f5d7decc0e2248efcd400130.png");
+}
+.mala{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721903036666/Pngtreetorandecorationwithmarigoldflowers_8666050.png");
+    background-repeat: no-repeat;
+background-size: 1530px 1000px;
+}
+.brrr{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721903627014/Pngtreepapercutflowerbordermothers_7609953.png");
+    background-repeat: no-repeat;
+background-size: 1530px 750px;
+}
+.brrrr{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721904656031/pngtree-summer-cartoon-beach-landscape-background-picture-image_2247979.jpg");
+    background-repeat: no-repeat;
+background-size: 1530px 750px;
+}
+.brr{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721904923366/pngtree-wedding-pink-roses-on-gray-background-picture-image_1466133.jpg");
+    background-repeat: no-repeat;
+background-size: 1530px 750px;
+}
+.brrrrrr{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721905728251/pngtree-choosing-the-perfect-look-at-boutique-png-image_13140914.png");
+    background-repeat: no-repeat;
+background-size: 1530px 750px;
+} */
+.flower{
+    background-image: url("https://upload.meeshosupplyassets.com/cataloging/1721911787171/Pngtreecherryblossomtreebranchwith_14960421.png");
+    background-repeat: no-repeat;
+    background-color: #f3416b;
+    background-size: 100% 100%;
+}
+
+
+.anitext {
+    
+    animation: color-change 1s infinite;
+    
+  }
+  
+  
+  @keyframes color-change {
+    0% { color: red; }
+    10% { color: rgb(250, 255, 94); }
+    20% { color: rgb(107, 255, 66); }
+    30% { color: rgb(66, 242, 255); }
+    40% { color: rgb(255, 66, 246); }
+    
+    50% { color: blue; }
+    60% { color: pink(255, 43, 142); }
+    70% { color: orange; }
+     
+    100% { color: red; }
+  }
+
+  input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+
+.hover-glow:hover {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+  transition: box-shadow 0.4s ease;
+}
